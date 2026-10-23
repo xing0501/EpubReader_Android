@@ -1,4 +1,4 @@
-# EpubReader (Android EPUB 直書閱讀器)
+# 極簡直閱 VertiReader (Android EPUB 直書閱讀器)
 
 這是一款專為 Android 打造的輕量、高度客製化且注重隱私的 EPUB 電子書閱讀器。提供流暢的閱讀體驗，並且完美支援中文的「直式排版」與「橫式排版」。
 
